@@ -2,7 +2,7 @@
 
 ## 1. API: Retrieve details of all chapters
 
-**URL:** `https://vedicscriptures.github.io/chapters`  
+**URL:** `https://vedicscriptures.github.io/bhagavad-gita/`
 **Method:** `GET`  
 **Description:** Retrieve details of all chapters in Shreemad Bhagavad Gita.
 
@@ -71,7 +71,7 @@
 
 ## 2. API: Retrieve specific slok and chapter
 
-**URL:** `https://vedicscriptures.github.io/slok/:ch/:sl`  
+**URL:** `https://vedicscriptures.github.io/bhagavad-gita/:ch/:sl/`
 **Method:** `GET`  
 **Description:** Retrieve specific slok and chapter from Shreemad Bhagavad Gita.
 

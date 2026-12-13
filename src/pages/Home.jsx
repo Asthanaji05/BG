@@ -10,7 +10,7 @@ function Home() {
     const fetchChapters = async () => {
       try {
         const response = await axios.get(
-          "https://vedicscriptures.github.io/chapters"
+          "https://vedicscriptures.github.io/bhagavad-gita/"
         );
         setChapters(response.data);
       } catch (error) {

@@ -37,7 +37,7 @@ function Reader() {
       try {
         setLoading(true);
         const response = await axios.get(
-          `https://vedicscriptures.github.io/slok/${chapter}/${currentVerse}`
+          `https://vedicscriptures.github.io/bhagavad-gita/${chapter}/${currentVerse}/`
         );
         setSlok(response.data);
         navigate(`/chapter/${chapter}/verse/${currentVerse}`);

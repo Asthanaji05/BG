@@ -11,7 +11,9 @@ function Sidebar() {
   useEffect(() => {
     const fetchChapters = async () => {
       try {
-        const response = await axios.get('https://vedicscriptures.github.io/chapters');
+        const response = await axios.get(
+          'https://vedicscriptures.github.io/bhagavad-gita/'
+        );
         setChapters(response.data);
       } catch (error) {
         console.error('Error fetching chapters:', error);
